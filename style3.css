@@ -1,0 +1,79 @@
+/* Estilização da barra de navegação */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffff
+  }
+  
+  .menu {
+    background-color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  .menu a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color:black ;
+    position: relative;
+    transition: color 0.3s;
+  }
+  
+  .menu a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    left: 0;
+    bottom: -5px;
+    background-color: #ce87cf;
+    transition: 0.3s;
+  }
+  
+  .menu a:hover {
+    color: #ce87cf;
+  }
+  
+  .menu a:hover::after {
+    width: 100%;
+  }
+  
+  .topo a {
+    color: black;          /* deixa o texto branco */
+    text-decoration: none; /* remove o sublinhado */
+    font-weight: 700;      /* mantém em negrito */
+}
+
+.topo a:hover {
+    color: black;        /* muda para amarelo ao passar o mouse (pode trocar a cor) */
+    
+}
+
+/* Corrigir header para ficar título em cima e menu embaixo */
+header {
+  flex-direction: column; /* empilha os itens */
+  justify-content: center;
+  text-align: center;
+}
+
+header nav {
+  margin-top: 10px; /* espaçamento entre título e menu */
+}
+header h1 {
+    font-family: 'Poppins', sans-serif; /* ou a fonte que você estiver usando */
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0;
+    color: #000; /* se quiser, posso ajustar a cor também */
+}
+header h1 a {
+    font-size: 45px; /* aumenta o tamanho */
+    font-weight: 700;
+}
+header {
+    text-align: center;
+}

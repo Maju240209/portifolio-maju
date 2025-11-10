@@ -1,0 +1,145 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* CONFIGURAÇÃO GERAL */
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* CABEÇALHO */
+header {
+  background-color: #ce87cf;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  font-size: 2.8em;
+  font-weight: 200;
+  cursor: pointer;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+}
+
+header nav a {
+  margin-right: 1.3em;
+  font-size: 1.5em;
+}
+
+header h1, a {
+  color: #000000;
+  transition: 0.2s ease-in-out;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+  padding: 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content h2 {
+  margin-bottom: 2%;
+  font-size: 2.2em;
+}
+
+.text {
+  margin-bottom: 10%;
+}
+
+.text p {
+  width: 75%;
+  font-size: 1.2em;
+  font-weight: 300;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+
+.projetos {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start; /* joga para o canto esquerdo */
+  align-items: center;
+  gap: 25px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.card {
+  width: 110px;
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.card img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 6px; /* quadrada com leve borda */
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.06);
+}
+
+/* FOTO DA FIGURE AO LADO */
+main figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+main figure img {
+  width: 400px;
+  height: 400px;
+  border-radius: 200px;
+  margin-bottom: 20px;
+  border: 2px solid #ce87cf;
+  transition: 0.2s ease-in-out;
+}
+
+main figure img:hover {
+  box-shadow: 0px 0px 8px #ce87cf;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #ce87cf;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+footer span {
+  font-size: 0.8em;
+  font-weight: 200;
+}
